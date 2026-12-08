@@ -241,7 +241,8 @@ A[index] = SIZE - index.
 
 Результат виконання програми:
 
-<!-- Скриншот виконання -->
+<img width="402" height="171" alt="image" src="https://github.com/user-attachments/assets/fd9d4d3d-2a3e-4325-b611-a0a9f1c6b42f" />
+
 
 ## Завдання 11
 
