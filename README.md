@@ -237,7 +237,7 @@ A[index] = SIZE - index.
 <img width="906" height="119" alt="image" src="https://github.com/user-attachments/assets/5ddc9e8a-43ab-4ecf-bf97-a4fb216eb629" />
 
 
-Розв'язання: [Task10](Task10).
+Розв'язання: [Завдання 10](Завдання%2010)
 
 Результат виконання програми:
 
@@ -248,7 +248,7 @@ A[index] = SIZE - index.
 <img width="930" height="79" alt="image" src="https://github.com/user-attachments/assets/56cfa840-0263-47a8-9148-e0432a5fb834" />
 
 
-Розв'язання: [Task11](Task11).
+Розв'язання: [Завдання 11](Завдання%2011).
 
 Результат виконання програми:
 
@@ -259,7 +259,7 @@ A[index] = SIZE - index.
 <img width="917" height="238" alt="image" src="https://github.com/user-attachments/assets/d13d0714-f20b-47a9-afa6-a736f2eb5687" />
 
 
-Розв'язання: [Task12](Task12).
+Розв'язання: [Завдання 12](Завдання%2012).
 
 Результати виконання програми:
 
