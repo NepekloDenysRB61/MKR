@@ -265,4 +265,9 @@ A[index] = SIZE - index.
 
 Результати виконання програми:
 
-<!-- Скриншоти виконання -->
+<img width="124" height="37" alt="image" src="https://github.com/user-attachments/assets/f84eaba7-e89f-4183-8cf1-ddca8358e391" />
+<img width="127" height="43" alt="image" src="https://github.com/user-attachments/assets/d74b70f6-6399-4e81-8168-db3066e27512" />
+<img width="178" height="41" alt="image" src="https://github.com/user-attachments/assets/04a4099e-d274-4015-a428-4420aa9c3096" />
+
+
+
