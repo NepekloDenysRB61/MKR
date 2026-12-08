@@ -1,10 +1,28 @@
-﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <CodeBlocks_project_file>
   <FileVersion major="1" minor="6" />
   <Project>
     <Option title="MKR" />
     <Option compiler="gcc" />
     <Build>
+      <Target title="Lab 12 Debug">
+        <Option output="bin/Debug/Lab12" prefix_auto="1" extension_auto="1" />
+        <Option object_output="obj/Debug/Lab12/" />
+        <Option type="1" />
+        <Option compiler="gcc" />
+        <Compiler>
+          <Add option="-g" />
+        </Compiler>
+      </Target>
+      <Target title="Lab 12 Release">
+        <Option output="bin/Release/Lab12" prefix_auto="1" extension_auto="1" />
+        <Option object_output="obj/Release/Lab12/" />
+        <Option type="1" />
+        <Option compiler="gcc" />
+        <Compiler>
+          <Add option="-O2" />
+        </Compiler>
+      </Target>
       <Target title="Lab 10 Debug">
         <Option output="bin/Debug/Lab10" prefix_auto="1" extension_auto="1" />
         <Option object_output="obj/Debug/Lab10/" />
@@ -35,24 +53,6 @@
       <Target title="Lab 11 Release">
         <Option output="bin/Release/Lab11" prefix_auto="1" extension_auto="1" />
         <Option object_output="obj/Release/Lab11/" />
-        <Option type="1" />
-        <Option compiler="gcc" />
-        <Compiler>
-          <Add option="-O2" />
-        </Compiler>
-      </Target>
-      <Target title="Lab 12 Debug">
-        <Option output="bin/Debug/Lab12" prefix_auto="1" extension_auto="1" />
-        <Option object_output="obj/Debug/Lab12/" />
-        <Option type="1" />
-        <Option compiler="gcc" />
-        <Compiler>
-          <Add option="-g" />
-        </Compiler>
-      </Target>
-      <Target title="Lab 12 Release">
-        <Option output="bin/Release/Lab12" prefix_auto="1" extension_auto="1" />
-        <Option object_output="obj/Release/Lab12/" />
         <Option type="1" />
         <Option compiler="gcc" />
         <Compiler>
